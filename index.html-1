@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>College Website</title>
+</head>
+
+<body>
+    <header>
+        <h1>Government City College (Autonomous)</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="department.html">Department</a>
+            <a href="studentlife.html">Student Life</a>
+            <a href="contect.html">Content</a>
+        </nav>
+    </header>
+    <hr>
+    <section id="about">
+        <h2>About Our College</h2>
+        <p>Government City College is one of the famous educational
+            institutions in the city.<br>
+            the college provides quality education and excellent campus
+            facilities for student.<br>
+            it offers different courses in science ,commerce and arts .<br>
+            The college also encourages sports and cultural activities.
+
+        </p>
+<img src="City-College-hyd_V_jpg--816x480-4g.jpg" alt="College Image1" height="100px" width="200px">
+
+ <img src="City-College-hyd_V_jpg--816x480-4g.jpg" alt="College Image2" height="100px" width="200px">
+
+
+
+ <img src="City-College-hyd_V_jpg--816x480-4g.jpg" alt="College Image3" height="100px" width="200px">
+
+
+
+ <img src="City-College-hyd_V_jpg--816x480-4g.jpg" alt="College Image1" height="100px" width="200px">
+
+
+
+    </section>
+    <hr>
+    <section id="histroy">
+        <h2>Histroy of Government City College</h2>
+        <p>
+            Government city collage was established in 1921.<br>
+            The collage has a long history of academics excellence .<br>
+            Thousands of students have graduated from this institution .<br>
+            Today,it is known for quality education and students success.
+        </p>
+
+    </section>
+</body>
+
+</html>

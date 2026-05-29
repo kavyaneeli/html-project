@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Document</title>
+    </head>
+    <body>
+        <section>
+            <h1>Student Life in an Govt city college</h1>
+            <p>Student life in govt city college (Autonomous) is often more dynamic,flexible,and career-focused compared to 
+                reguiar colleges.Because these colleges have the freedom to design their own syllabus,conduct exams,
+                and manage activities,student experience a more engaging and practical leaning environment.</p>
+                <div>
+                    <h2>1.Academic flexibility</h2>
+                <ul>
+                    <li>Courses are designed by the college itself, not strictly by a university.</li>
+                    <li>Students can learn modrn technologies and updated subjects faster.</li>
+                    <li>Internal assessments,projects,and practical learing are encouraged</li>
+                </ul>
+                </div>
+                <div>
+                    <h2>2.Skill Development</h2>
+                    <ul>
+                        <li>Regular workshops,hackathons,and coding contents.</li>
+                        <li>Communication and leadership skills are developed through seminars and events.</li>
+                        <li>Exposure to real-world problems and innovation challenges.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>3.Festivals and Events</h2>
+                    <ul>
+                        <li>Tech Fest Cultural Fests, and Sports Meets are organsied by students.</li>
+                        <li>Students plan, manage, and Participate-improving creativity and responsibility.</li>
+                    </ul>
+                    <div>
+                        <h2>4.Internships and Industry Exposure</h2>
+                        <ul>
+                            <li>Many autonomous colleges have tie-ups with companies.</li>
+                            <li>Students get internship opportunities and placement training programs.</li>
+                        </ul>
+                    </div>
+                </section>
+    </body>
+</html>
